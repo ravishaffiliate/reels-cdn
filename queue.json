@@ -336,6 +336,52 @@
       "ig_media_id": "18319714213303203",
       "permalink": "https://www.instagram.com/stories/truly.friendly/4039367192923206367",
       "posted_at": "2026-11-27T03:29:54+0000"
+    },
+    {
+      "id": "2026-11-28_story_am",
+      "type": "story",
+      "due": "2026-11-28T08:55:00+05:30",
+      "image": "media/2026-11-28_story_am.jpg",
+      "status": "pending"
+    },
+    {
+      "id": "2026-11-28_averaging-down",
+      "type": "reel",
+      "due": "2026-11-28T12:55:00+05:30",
+      "video": "media/2026-11-28_averaging-down.mp4",
+      "cover": "media/2026-11-28_averaging-down_cover.jpg",
+      "caption": "Stock gira, aur aapne aur khareed liya. Smart move ya trap? 🤔\n\n• 10 shares @ ₹100 + 10 shares @ ₹80 = ₹1,800, average ₹90\n• Stock ₹60 par: bina average loss ₹400, average karke loss ₹600\n• Average price ghata, par risk par paisa ₹1,000 se ₹1,800 ho gaya\n\nRule: add karna hai to pehle se plan + stop-loss. Sirf girne ki wajah se mat khareedo.\n\nComment karo: aapne kabhi average kiya hai? Follow karo, roz 1 money rule.\n\nCharts are illustrations, not real price data. Educational content only, not financial advice.\n\n#averagingdown #stockmarketindia #tradingpsychology #riskmanagement #sharemarket #investingforbeginners #hinglish #financialliteracy #tradingbuddy",
+      "status": "pending"
+    },
+    {
+      "id": "2026-11-28_carousel_chart-words",
+      "type": "carousel",
+      "due": "2026-11-28T17:55:00+05:30",
+      "images": [
+        "media/2026-11-28_c01.jpg",
+        "media/2026-11-28_c02.jpg",
+        "media/2026-11-28_c03.jpg",
+        "media/2026-11-28_c04.jpg",
+        "media/2026-11-28_c05.jpg"
+      ],
+      "caption": "Chart padhne ke 5 basic words 📈 Save karo!\n\n1. Trend: price ki overall direction\n2. Support: floor jaisa area, jahan buyers aksar aate hain\n3. Resistance: chhat jaisa area, jahan sellers aksar bechte hain\n4. Breakout: level ke bahar nikalna (fake bhi ho sakta hai)\n5. Volume: kitne shares trade hue\nBonus: Candle = open, high, low, close\n\nKaunsa word confuse karta hai? Comment karo. Aaj 7:55 PM: Support aur Resistance ki Reel.\n\nCharts are illustrations, not real price data. Educational content only, not financial advice.\n\n#technicalanalysis #chartpatterns #stockmarketindia #tradingforbeginners #sharemarket #candlestick #hinglish #financialliteracy #tradingbuddy",
+      "status": "pending"
+    },
+    {
+      "id": "2026-11-28_support-resistance",
+      "type": "reel",
+      "due": "2026-11-28T19:55:00+05:30",
+      "video": "media/2026-11-28_support-resistance.mp4",
+      "cover": "media/2026-11-28_support-resistance_cover.jpg",
+      "caption": "Price baar baar ek hi jagah se palat'ta kyun hai? 📊\n\n• Support = floor: yahan buyers aksar aate hain\n• Resistance = chhat: yahan sellers bechne lagte hain\n• Ye exact line nahi, ek area hota hai\n• Levels toot sakte hain, aur toota support baad mein resistance ban sakta hai\n\nRule: levels guarantee nahi. Plan + stop-loss ke saath hi trade.\n\nSave karo aur follow karo, roz 1 chart lesson.\n\nCharts are illustrations, not real price data. Educational content only, not financial advice.\n\n#supportandresistance #technicalanalysis #chartpatterns #stockmarketindia #tradingforbeginners #priceaction #hinglish #sharemarket #tradingbuddy",
+      "status": "pending"
+    },
+    {
+      "id": "2026-11-28_story_pm",
+      "type": "story",
+      "due": "2026-11-28T20:55:00+05:30",
+      "image": "media/2026-11-28_story_pm.jpg",
+      "status": "pending"
     }
   ]
 }
