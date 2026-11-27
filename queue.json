@@ -382,6 +382,52 @@
       "due": "2026-11-28T20:55:00+05:30",
       "image": "media/2026-11-28_story_pm.jpg",
       "status": "pending"
+    },
+    {
+      "id": "2026-11-29_story_am",
+      "type": "story",
+      "due": "2026-11-29T08:55:00+05:30",
+      "image": "media/2026-11-29_story_am.jpg",
+      "status": "pending"
+    },
+    {
+      "id": "2026-11-29_repo-rate",
+      "type": "reel",
+      "due": "2026-11-29T12:55:00+05:30",
+      "video": "media/2026-11-29_repo-rate.mp4",
+      "cover": "media/2026-11-29_repo-rate_cover.jpg",
+      "caption": "RBI ek rate badalta hai, aur aapki EMI hil jaati hai. Kaise? 🏦\n\n• Repo rate = jis rate par RBI banks ko short term loan deta hai\n• Repo badha → banks ka cost badha → loan aur EMI mehngi ho sakti hai\n• Example (illustration): ₹20 lakh, 20 saal, 8.5% → 9%: EMI ~₹17,356 se ~₹17,995 (~₹640/mahina zyada)\n• Repo ghata → loan sasta, par FD rate bhi kam ho sakta hai\n• Faisla: RBI ki 6-member Monetary Policy Committee, aam taur par saal mein 6 meetings\n\nSave karo aur follow karo, roz 1 money rule.\n\nExample rates are illustrations, not current rates. Charts are illustrations, not real price data. Educational content only, not financial advice.\n\n#reporate #rbi #emi #homeloan #monetarypolicy #personalfinance #financialliteracy #hinglish #moneytips #tradingbuddy",
+      "status": "pending"
+    },
+    {
+      "id": "2026-11-29_carousel_rate-effects",
+      "type": "carousel",
+      "due": "2026-11-29T17:55:00+05:30",
+      "images": [
+        "media/2026-11-29_c01.jpg",
+        "media/2026-11-29_c02.jpg",
+        "media/2026-11-29_c03.jpg",
+        "media/2026-11-29_c04.jpg",
+        "media/2026-11-29_c05.jpg"
+      ],
+      "caption": "RBI rate badhaye, to ye 5 cheezein badal sakti hain 🏦 Save karo!\n\n1. Loan EMI badh sakti hai (khaaskar floating rate)\n2. FD rates aksar badhte hain\n3. Companies ka udhaar mehnga\n4. Kharcha thoda dheema ho sakta hai\n5. Stock valuations par aksar dabaav, par hamesha nahi\nAur rate ghata, to aksar ulta asar.\n\nAap par sabse zyada asar kiska? Comment karo. Follow karo, roz 1 money rule.\n\nCharts are illustrations, not real price data. Educational content only, not financial advice.\n\n#reporate #rbi #monetarypolicy #emi #fixeddeposit #stockmarketindia #personalfinance #hinglish #financialliteracy #tradingbuddy",
+      "status": "pending"
+    },
+    {
+      "id": "2026-11-29_one-percent-rule",
+      "type": "reel",
+      "due": "2026-11-29T19:55:00+05:30",
+      "video": "media/2026-11-29_one-percent-rule.mp4",
+      "cover": "media/2026-11-29_one-percent-rule_cover.jpg",
+      "caption": "₹1 lakh ka account. Ek trade mein kitna loss allowed? ⏱️\n\n• Kai traders ka rule: ek trade mein sirf 1% risk = ₹1,000\n• Entry ₹500, stop-loss ₹490 → risk ₹10/share\n• ₹1,000 ÷ ₹10 = 100 shares\n• 10 galat trades × ₹1,000 = account phir bhi ₹90,000\n• 10 galat trades × ₹10,000 = account ₹0\n\nRule: pehle risk tay karo, stop-loss se quantity nikalo.\n\nComment karo: aap kitna risk lete ho? Follow karo, roz 1 money rule.\n\nCharts are illustrations, not real price data. Educational content only, not financial advice.\n\n#riskmanagement #positionsizing #stoploss #tradingforbeginners #stockmarketindia #tradingpsychology #hinglish #sharemarket #tradingbuddy",
+      "status": "pending"
+    },
+    {
+      "id": "2026-11-29_story_pm",
+      "type": "story",
+      "due": "2026-11-29T20:55:00+05:30",
+      "image": "media/2026-11-29_story_pm.jpg",
+      "status": "pending"
     }
   ]
 }
