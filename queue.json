@@ -342,7 +342,10 @@
       "type": "story",
       "due": "2026-11-28T08:55:00+05:30",
       "image": "media/2026-11-28_story_am.jpg",
-      "status": "pending"
+      "status": "posted",
+      "ig_media_id": "18197134513404807",
+      "permalink": "https://www.instagram.com/stories/truly.friendly/4040090645075935684",
+      "posted_at": "2026-11-28T08:56:06+05:30"
     },
     {
       "id": "2026-11-28_averaging-down",
